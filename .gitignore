@@ -1,0 +1,4 @@
+.env
+last_nick.txt
+__pycache__/
+*.pyc
